@@ -1,1 +1,1 @@
-TBD..
+`kubectl apply -f=deployment.yaml` -> applying kubernetes configurations through files 
