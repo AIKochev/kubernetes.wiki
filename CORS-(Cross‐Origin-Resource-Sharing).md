@@ -1,5 +1,3 @@
-CORS stands for Cross-Origin Resource Sharing.
-
 It's a security concept built into modern browsers.
 
 And it has one simple goal: Resources (e.g. endpoints, data) exposed by a server should not be accessible by some other random server.
